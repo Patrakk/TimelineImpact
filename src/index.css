@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-white: #FFFFFF;
+  --color-gray-light: #FCFCFC;
+
+  --color-text-theme: #121212;
+  --color-background-theme: #F5F5F5;
+
+  --color-pink-card: #FCF7F9;
+  --color-pink-banner: #F1D1DF;
+  --color-pink-border: #F7E1EB;
+  --color-pink-text: #68354e;
+
+  --color-green-card: #F6F9F7;
+  --color-green-banner: #CFE1D6;
+  --color-green-border: #E6F1EA;
+  --color-green-text: #2E553D;
+
+  --color-blue-card: #F3F9FD;
+  --color-blue-banner: #C1DEF5;
+  --color-blue-border: #DBEDF8;
+  --color-blue-text: #264A72;
+
+  --color-gray-border: #F2F2F2;
+}
+
+:root.dark {
+  --color-white: #181818;
+  --color-gray-light: #121212;
+
+  --color-text-theme: #FCFCFC;
+  --color-background-theme: #262626;
+
+  --color-pink-card: #3b2a2f;
+  --color-pink-banner: #5e3c4d;
+  --color-pink-border: #764f62;
+  --color-pink-text: #FADADD;
+
+  --color-green-card: #1e2f29;
+  --color-green-banner: #365d4d;
+  --color-green-border: #4c7d68;
+  --color-green-text: #C7F4DA;
+
+  --color-blue-card: #1d2c38;
+  --color-blue-banner: #345a79;
+  --color-blue-border: #467aa6;
+  --color-blue-text: #D0E9FF;
+
+  --color-gray-border: #333;
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out forwards;
+}
+
+* {
+    font-family: 'Outfit', sans-serif;
+    transition: background-color 0.4s ease,
+    border-color 0.4s ease,
+    color 0.4s ease,
+    fill 0.4s ease,
+    stroke 0.4s ease;
+}
